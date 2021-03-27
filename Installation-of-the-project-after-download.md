@@ -1,20 +1,20 @@
 ## Step 1
 Run the command on project directory
-composer install
+`composer install`
 ## Step2
 Run the command on project directory
-npm install
+`npm install`
 ## Step3
 Run the command on project directory
-npm run dev
+`npm run dev`
 ## Step4
-Copy .env file command on directory
-copy .env.example .env
+`Copy .env file command on directory`
+`copy .env.example .env`
 
 ## Step5
 After copy .env file run the command for generate key
 
-php artisan key:generate
+`php artisan key:generate`
 
 ## Step6
 Create a database and import .SQL file into database
@@ -27,4 +27,4 @@ DB_DATABASE=Databasename
 
 ## All set
 
-Now run the project in localhost or php artisan serve command
+Now run the project in localhost or `php artisan serve` command
