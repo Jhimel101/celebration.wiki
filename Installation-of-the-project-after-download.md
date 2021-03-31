@@ -9,7 +9,7 @@ Run the command on project directory
 `npm run dev`
 ## Step4
 `Copy .env file command on directory`
-`copy .env.example .env`
+`cp .env.example .env`
 
 ## Step5
 After copy .env file run the command for generate key
